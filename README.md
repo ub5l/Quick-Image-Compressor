@@ -17,6 +17,7 @@
 * **Smart Target Size:** Enter a max size in KB (e.g., `500 KB` or `1000 KB`) and the app automatically optimizes quality and dimensions to fit under the limit.
 * **Manual Control & Presets:** Adjust quality (`10%–100%`), resize dimensions, or use one-click presets for government portals, university applications, and 4×6 photos.
 * **EXIF Stripper & Batch Mode:** Removes hidden GPS/camera metadata and processes multiple images/folders at once (`JPG`, `PNG`, `WEBP`).
+* I USED AI TO DEVLOPE THIS PROJECT
 
 ### Run
 ```bash
